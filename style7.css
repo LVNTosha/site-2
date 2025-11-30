@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    font-family: Helvetica, sans-serif;
+    justify-content: space-between;
+    background-image: url(./kosmiceskii-fon-realisticnyi-zvezdnyi-nocnoi-kosmos-i-siausie-zvezdy-mlecnyi-put-i-galaktika-cveta-zvezdnoi-pyli.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    scrollbar-width: none;
+    overflow: hidden;
+}
+.bg-black{
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    height: 100vh;
+    width: 100vw;
+}
+header, main, footer{
+    position: relative;
+}
+header{
+    display: flex;
+    font-size: 1.3vw;
+    justify-content: space-between;
+    padding: 30px;
+}
+.logo{
+    background-image: url(./logo_high_res.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 5vw;
+    height: 4vw;
+}
+.company-name{
+    font-size: 1.1vw;
+    padding-left: 20px;
+    padding-right: 50vw;
+}
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+h1{
+    text-align: center;
+    width: 70vw;
+    margin-bottom: 1%;
+    font-size: 4vw;
+}
+h2{
+    text-align: center;
+    width: 70vw;
+    margin-bottom: 5%;
+    font-size: 3vw;
+}
+.label-name{
+    display: block;
+    font-size: 1.5vw;
+    margin-bottom: 7px;
+    text-align: center;
+}
+.input_name{
+    display: block;
+    border-radius: 7px;
+    border: none;
+    font-size: 28px;
+    width: 40vw;
+    padding: 7px;
+}
+footer{
+    display: flex;
+    padding: 30px 30px 20px;
+    align-items: center;
+}
+a{
+    color: #fff;
+    text-decoration: none;
+}
+a:hover{
+    transform: scale(1.2);
+    transition: transform 0.5s;
+}
+.not:hover{
+    transform: none;
+}
+.button{
+    display: block;
+    font-size: 1.25vw;
+    padding: 7px 15px;
+    margin: 15px auto 0;
+    border-radius: 7px;
+    border: none;
+    color: #fff;
+    background-color: blueviolet;
+}
+.button:hover{
+    transform: scale(0.9);
+    transition: transform 0.3s;
+}
